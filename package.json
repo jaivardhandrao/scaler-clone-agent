@@ -1,0 +1,21 @@
+{
+  "name": "scaler-clone-agent",
+  "version": "1.0.0",
+  "description": "Conversational CLI agent that clones the Scaler Academy website using Gemini",
+  "type": "module",
+  "main": "agent.js",
+  "scripts": {
+    "start": "node agent.js",
+    "agent": "node agent.js"
+  },
+  "bin": {
+    "scaler-clone-agent": "agent.js"
+  },
+  "keywords": ["ai", "agent", "cli", "gemini", "scaler"],
+  "author": "jaivardhandrao",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5"
+  }
+}
