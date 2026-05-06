@@ -12,6 +12,22 @@ It is powered by **Google Gemini** (`gemini-2.5-flash` by default) and exposes f
 
 ---
 
+## See it in action
+
+The agent reasons step-by-step in the terminal, calling tools to write each file:
+
+![Agent loop running in the terminal](docs/img/agent-run.png)
+
+…and produces a real, browser-openable Scaler Academy clone:
+
+![Generated Scaler clone rendered in the browser](docs/img/site-preview.png)
+
+The repo layout after one run:
+
+![Project tree](docs/img/project-tree.png)
+
+---
+
 ## Demo
 
 The agent generates a folder (default `scaler_site/`) containing:
